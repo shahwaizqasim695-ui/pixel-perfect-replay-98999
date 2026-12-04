@@ -37,7 +37,7 @@ export function Hero() {
       </div>
       <a href="#book" className="absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-[10px] tracking-[0.3em] text-gold uppercase" aria-label="Scroll to the book">
         Scroll
-        <motion.span animate={reduce ? undefined : { y: [0, 8, 0] }} transition={{ repeat: Infinity, duration: 2 }}><ChevronDown className="size-4" /></motion.span>
+        <motion.span animate={reduce ? {} : { y: [0, 8, 0] }} transition={{ repeat: Infinity, duration: 2 }}><ChevronDown className="size-4" /></motion.span>
       </a>
     </section>
   );

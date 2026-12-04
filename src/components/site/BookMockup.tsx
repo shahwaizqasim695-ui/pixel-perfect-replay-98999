@@ -9,7 +9,7 @@ export function BookMockup({ className, eager = false }: { className?: string; e
       <motion.div
         className="relative mx-auto aspect-[911/1382] w-full [transform-style:preserve-3d]"
         initial={{ rotateY: -22, rotateX: 4 }}
-        whileHover={reduce ? undefined : { rotateY: -10, rotateX: 2, y: -8 }}
+        whileHover={reduce ? {} : { rotateY: -10, rotateX: 2, y: -8 }}
         transition={{ type: "spring", stiffness: 80, damping: 16 }}
       >
         {/* page block */}

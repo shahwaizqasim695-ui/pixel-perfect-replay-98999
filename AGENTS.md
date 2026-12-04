@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All site copy and configurable links (purchase URL, email, socials) live in src/content/site.ts — one place for author edits.
+- Site sections are components in src/components/site/; the home route only composes them.
+- Contact form validates in the browser only; no delivery is connected, so it must never claim a message was sent.

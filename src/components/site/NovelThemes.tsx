@@ -14,7 +14,7 @@ export function NovelThemes() {
         </Reveal>
         <ol className="lg:col-span-7 lg:col-start-6">
           {themes.map((t, i) => {
-            const Icon = icons[i];
+            const Icon = icons[i] ?? Compass;
             return (
               <Reveal key={t.title} delay={i * 0.05}>
                 <li className="group grid grid-cols-[auto_minmax(0,1fr)] items-start gap-6 border-t border-border py-8 sm:grid-cols-[4rem_auto_minmax(0,1fr)] sm:items-center sm:gap-10">
